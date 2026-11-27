@@ -1,0 +1,214 @@
+m255
+K4
+z2
+!s11f vlog 2021.1 2021.02, Feb  2 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/mnt/Apps/Project_bin/Practice_Problems/SystemVerilog/10/simulation
+Ycounter
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1795790185
+!i10b 1
+!s100 bagRgWn?TD8EU=eaLYi<B1
+Ij;ga;7joRPD6@[AHTDOCG0
+S1
+R0
+w1795759485
+8../tb/interface.sv
+F../tb/interface.sv
+!i122 1
+Z3 L0 1 0
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OV;L;2021.1;73
+r1
+!s85 0
+31
+Z6 !s108 1795790185.000000
+!s107 ../tb/interface.sv|
+!s90 -reportprogress|300|-sv|../tb/interface.sv|
+!i113 1
+o-sv
+Z7 tCvgOpt 0
+Xcoverage_pkg
+R1
+R2
+!i10b 1
+!s100 Y9d8I0oP_L`ASHfGoRHPH3
+I1^MJK@fU5:hGK6]CM=;f`1
+S1
+R0
+w1795790171
+8../tb/coverage.sv
+F../tb/coverage.sv
+!i122 6
+L0 2 0
+V1^MJK@fU5:hGK6]CM=;f`1
+R5
+r1
+!s85 0
+31
+R6
+!s107 ../tb/coverage.sv|
+!s90 -reportprogress|300|-sv|../tb/coverage.sv|
+!i113 1
+o-sv
+R7
+Xdriver_sv_unit
+Z8 !s115 counter_if
+R1
+Z9 DXx4 work 15 transaction_pkg 0 22 a>?gJh1R8ib_LhLBi`0[O1
+R2
+V5Z?^cd?GSAY`lCBUIQ]gY2
+r1
+!s85 0
+!i10b 1
+!s100 fAmNK?ZYT>nP3B62[QWS[3
+I5Z?^cd?GSAY`lCBUIQ]gY2
+!i103 1
+S1
+R0
+w1795789495
+8../tb/driver.sv
+F../tb/driver.sv
+!i122 4
+R3
+R5
+31
+R6
+!s107 ../tb/driver.sv|
+!s90 -reportprogress|300|-sv|../tb/driver.sv|
+!i113 1
+o-sv
+R7
+Xgenerator_sv_unit
+R1
+R9
+R2
+V9CZDnnQMG^FdSfh_1KUn^1
+r1
+!s85 0
+!i10b 1
+!s100 WPAD]G3NQ9ZKa6nISL<K53
+I9CZDnnQMG^FdSfh_1KUn^1
+!i103 1
+S1
+R0
+w1795788988
+8../tb/generator.sv
+F../tb/generator.sv
+!i122 3
+R3
+R5
+31
+R6
+!s107 ../tb/generator.sv|
+!s90 -reportprogress|300|-sv|../tb/generator.sv|
+!i113 1
+o-sv
+R7
+Xmonitor_sv_unit
+R8
+R1
+R9
+R2
+VUbIGQC^DUWnbYVkJ:5KAe0
+r1
+!s85 0
+!i10b 1
+!s100 l1GgEFRQ55N;iHSKL=Y081
+IUbIGQC^DUWnbYVkJ:5KAe0
+!i103 1
+S1
+R0
+w1795789560
+8../tb/monitor.sv
+F../tb/monitor.sv
+!i122 5
+R3
+R5
+31
+R6
+!s107 ../tb/monitor.sv|
+!s90 -reportprogress|300|-sv|../tb/monitor.sv|
+!i113 1
+o-sv
+R7
+Xscoreboard_sv_unit
+R1
+R9
+DXx4 work 12 coverage_pkg 0 22 1^MJK@fU5:hGK6]CM=;f`1
+R2
+VfEHme:OePXGA@zZeNhlKS3
+r1
+!s85 0
+!i10b 1
+!s100 c6g9?L0n;Wg8>NI3HTl]93
+IfEHme:OePXGA@zZeNhlKS3
+!i103 1
+S1
+R0
+w1795790059
+8../tb/scoreboard.sv
+F../tb/scoreboard.sv
+!i122 7
+R3
+R5
+31
+R6
+!s107 ../tb/scoreboard.sv|
+!s90 -reportprogress|300|-sv|../tb/scoreboard.sv|
+!i113 1
+o-sv
+R7
+Xtransaction_pkg
+R1
+R2
+!i10b 1
+!s100 bRP;Tnh3j543:0b?@9N2W3
+Ia>?gJh1R8ib_LhLBi`0[O1
+S1
+R0
+w1795789143
+8../tb/transaction.sv
+F../tb/transaction.sv
+!i122 2
+R3
+Va>?gJh1R8ib_LhLBi`0[O1
+R5
+r1
+!s85 0
+31
+R6
+!s107 ../tb/transaction.sv|
+!s90 -reportprogress|300|-sv|../tb/transaction.sv|
+!i113 1
+o-sv
+R7
+vupdown
+R1
+R2
+!i10b 1
+!s100 0L4gE6_HY99[ld]f54@=l2
+IU9hJT?:`lmL`KTFPE6c5c1
+S1
+R0
+w1788350761
+8../10.sv
+F../10.sv
+!i122 0
+L0 1 22
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 ../10.sv|
+!s90 -reportprogress|300|-sv|../10.sv|
+!i113 1
+o-sv
+R7

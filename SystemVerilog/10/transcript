@@ -1,0 +1,13 @@
+project open /mnt/Apps/Project_bin/Practice_Problems/SystemVerilog/10/modelsim.ini
+# Project file /mnt/Apps/Project_bin/Practice_Problems/SystemVerilog/10/modelsim.ini.mpf was not found.
+# Unable to open project.
+pwd
+# /mnt/Apps/Project_bin/Practice_Problems/SystemVerilog/10
+/mnt/Apps/Project_bin/Practice_Problems/SystemVerilog/10
+# invalid command name "/mnt/Apps/Project_bin/Practice_Problems/SystemVerilog/10"
+cd /mnt/Apps/Project_bin/Practice_Problems/SystemVerilog/10
+# reading modelsim.ini
+pwd
+# /mnt/Apps/Project_bin/Practice_Problems/SystemVerilog/10
+# Break key hit
+exit
